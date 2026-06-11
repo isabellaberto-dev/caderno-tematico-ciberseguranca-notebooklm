@@ -3,7 +3,7 @@
 
 ## Tema: Fundamentos de Cibersegurança
 
-# Contexto e Objetivos
+# 🎯 Contexto e Objetivos
 
 O tema escolhido para este projeto foi **Fundamentos de Cibersegurança**.
 
@@ -47,7 +47,7 @@ https://www.netacad.com/
 
 ---
 
-# Engenharia de Prompts
+# 🤖 Engenharia de Prompts
 
 ## Prompt 1
 
@@ -153,7 +153,7 @@ O plano de estudos apresentou uma sequência lógica de aprendizado, permitindo 
 
 ---
 
-# Mini Guia de Estudos
+# 📖 Mini Guia de Estudos
 
 ## O que é Cibersegurança?
 
@@ -180,7 +180,7 @@ Cibersegurança é o conjunto de práticas, tecnologias e processos utilizados p
 
 ---
 
-# Glossário
+# 📘 Glossário
 
 ### Cibersegurança
 
